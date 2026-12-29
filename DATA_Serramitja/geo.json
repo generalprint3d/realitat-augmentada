@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "Envolupant_Serramitja_2500x2500",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"fid":1},"geometry":{"type":"Polygon","coordinates":[[[2.033996533280912,41.802055434553907],[2.064086165660222,41.802304537091359],[2.064413630851178,41.779790054784677],[2.034334522552418,41.779541147868628],[2.033996533280912,41.802055434553907]]]}}
+]
+}
