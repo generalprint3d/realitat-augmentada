@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "AOI-Borreda",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{},"geometry":{"type":"Polygon","coordinates":[[[1.978873603660399,42.141576230813051],[2.003073056879354,42.141789065175494],[2.003284896231821,42.128281431271176],[1.979090583060259,42.12806869707083],[1.978873603660399,42.141576230813051]]]}}
+]
+}
