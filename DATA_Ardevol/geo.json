@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "Envolupant_11500x11500m_Ardevol",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"id":null},"geometry":{"type":"MultiPolygon","coordinates":[[[[1.456106457859406,41.811503079623677],[1.453613024047417,41.915044493446807],[1.59224381131058,41.916828111444019],[1.594513901670446,41.813280266759961],[1.456106457859406,41.811503079623677]]]]}}
+]
+}
