@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "Envolupant_3500_Julia_v1",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"id":null},"geometry":{"type":"MultiPolygon","coordinates":[[[[1.370712941929602,42.674892533290759],[1.413412162460137,42.675492046591508],[1.414213215843259,42.643984450923426],[1.371535530824305,42.643385594408009],[1.370712941929602,42.674892533290759]]]]}}
+]
+}
